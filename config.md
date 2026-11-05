@@ -16,7 +16,7 @@ LinkHeadShot = "/assets/WebsiteHeadshot.jpg"
 LinkCV      = "/assets/WebsiteCV.pdf"
 LinkEmail   = "mailto:lindsay.robinson@student.unimelb.edu.au"
 LinkUniMelb = "https://fbe.unimelb.edu.au/our-people/graduate-research/economics/lindsay-robinson"
-LinkSSRN    = "https://ssrn.com/author=9728612"
+LinkSSRN    = "https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=9728612"
 LinkScholar = "https://scholar.google.com.au/citations?user=Rg9dtVoAAAAJ"
 +++
 
