@@ -21,8 +21,8 @@ LinkScholar = "https://scholar.google.com.au/citations?user=Rg9dtVoAAAAJ"
 +++
 
 <!--    
-LinkPhone           = "sms:+61425880942"
-LinkGitHub          = "https://github.com/LindsayTRobinson"
-LinkX               = "https://x.com/lindsayrobins0n"
-LinkArXiv           = "https://arxiv.org/search/econ?searchtype=author&query=Robinson+L"
+LinkPhone           = 
+LinkGitHub          = 
+LinkX               = 
+LinkArXiv           = 
 -->
