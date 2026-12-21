@@ -18,7 +18,7 @@
                         Their parsimony allows them to quickly adapt to their competitors' strategies, and efficiently condition their own strategies on high-dimensional representations of the price history.
                         The algorithms can coordinate consistently on joint-profit-maximizing collusive prices in a repeated, simultaneous-move oligopoly pricing game, orders of magnitude faster than previously documented.  
                         They coordinate on collusive prices using empirically familiar price-matching strategies that support genuine, incentive compatible collusive equilibria. 
-                        Their ability to collude is robust to their internal parameters, but tends to break down in strategic environments where collusion is not incentive compatible.
+                        Their ability to collude is robust to their internal parameters, but tends to break down in strategic environments where collusion is not incentive compatible. 
                     </div>
             </details>
             <a title="Download Slides" class="PaperLink"  
