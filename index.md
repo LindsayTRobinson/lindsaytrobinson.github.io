@@ -13,11 +13,12 @@
                 <summary title="Show/Hide Abstract" class="PaperLink"> Abstract </summary>
                     <div class="AbstractText">
                         Autonomous algorithmic collusion occurs when firms delegate to autonomous algorithms that learn to collude with each other through repeated interaction.   
-                        I show how efficient learning algorithms can increase the speed and perfection of autonomous algorithmic collusion.
-                        I consider Q-learning pricing algorithms with a parsimonious Q-function approximation that scales linearly in the dimension of their price history representation.  
-                        The Q-function approximation allows the algorithms to learn quickly, and to distinguish efficiently between short and long run competitor pricing behaviour.  
-                        The algorithms can coordinate quickly on perfect, joint-profit-maximizing collusive prices in a repeated, simultaneous-move oligopoly pricing game.  
-                        I explore the robustness of collusive prices to the algorithms' parametrization and the strategic environment, and discuss competition policy implications.
+                        I show how efficient learning algorithms can achieve fast and perfect autonomous algorithmic collusion.
+                        I consider Q-learning pricing algorithms with parsimonious, parametric functional representations of their strategic environment.
+                        Their parsimony allows them to quickly adapt to their competitors' strategies, and efficiently condition their own strategies on high-dimensional representations of the price history.
+                        The algorithms can coordinate consistently on joint-profit-maximizing collusive prices in a repeated, simultaneous-move oligopoly pricing game, orders of magnitude faster than previously documented.  
+                        They coordinate on collusive prices using empirically familiar price-matching strategies that support genuine, incentive compatible collusive equilibria. 
+                        Their ability to collude is robust to their internal parameters, but tends to break down in strategic environments where collusion is not incentive compatible.
                     </div>
             </details>
             <a title="Download Slides" class="PaperLink"  
